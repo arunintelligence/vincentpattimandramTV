@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Testimonials - Vincent Pattimandram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Vincent Pattimandram</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="videos.html">All Videos</a>
+            <a href="about.html">About</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Share Your Thoughts!</h2>
+        <p>Leave a testimonial about Vincent Pattimandram’s motivational speeches.</p>
+
+        <form id="testimonialForm">
+            <input type="text" id="name" placeholder="Your Name" required><br>
+            <textarea id="message" placeholder="Your Message" rows="4" required></textarea><br>
+            <button type="submit">Submit Testimonial</button>
+        </form>
+
+        <h3>Previous Testimonials</h3>
+        <div id="testimonialList"></div>
+    </div>
+
+    <footer>
+        &copy; 2025 Vincent Pattimandram | All rights reserved
+    </footer>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database.js"></script>
+    <!-- Your JS -->
+    <script src="script.js"></script>
+</body>
+</html>
